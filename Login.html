@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>RAKHITA SCHOOL</title>
+    <meta name="description" content="" />
+    <meta name="keywords" content="" />
+
+    <!-- Favicons -->
+    <link href="assets/img/logo.png" rel="icon" />
+    <link href="assets/img/logo.png" rel="apple-touch-icon" />
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Satisfy:wght@400&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Vendor CSS Files -->
+    <link
+      href="assets/vendor/bootstrap/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="assets/vendor/bootstrap-icons/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+    <link href="assets/vendor/aos/aos.css" rel="stylesheet" />
+    <link
+      href="assets/vendor/glightbox/css/glightbox.min.css"
+      rel="stylesheet"
+    />
+    <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet" />
+
+    <!-- Main CSS File -->
+    <link href="assets/css/main.css" rel="stylesheet" />
+    <style>
+      #admin-login {
+        width: 100%;
+        padding: 20px;
+      }
+
+      #admin-login h2 {
+        color: #ffffffef;
+        text-align: center;
+        margin-bottom: 20px;
+      }
+
+      @media (min-width: 1024px) {
+        #admin-login .hero h2,
+        #admin-login .hero p {
+          max-width: 100%;
+        }
+      }
+
+      #admin-login label {
+        display: block;
+        margin-bottom: 5px;
+        color: #fff;
+        font-size: 1.1em;
+        text-align: start;
+      }
+
+      #admin-login input {
+        width: 100%;
+        padding: 8px;
+        margin-bottom: 10px;
+        border: 1px solid #4caf50;
+        border-radius: 4px;
+        box-sizing: border-box;
+      }
+      input:focus {
+        outline: none;
+        border-color: #45a049;
+      }
+
+      .btn-primary {
+        width: 100%;
+        padding: 10px;
+        background-color: #345995;
+        color: white;
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+      }
+
+      .password-wrapper {
+        position: relative;
+        display: flex;
+        align-items: center;
+      }
+
+      input[type="password"],
+      input[type="text"] {
+        width: 100%;
+        padding-right: 40px;
+      }
+
+      .toggle-password {
+        position: absolute;
+        right: 10px;
+        cursor: pointer;
+        font-size: 1.2em;
+        color: #4caf50;
+        margin-top: -6px;
+      }
+
+      .btn-primary:hover {
+        background-color: #0049bd;
+      }
+
+      .error-message {
+        color: rgb(255, 45, 45);
+        font-size: 1em;
+        font-weight: 600;
+        margin-top: -6px;
+        margin-bottom: 10px;
+        display: none;
+        text-align: left;
+      }
+    </style>
+  </head>
+
+  <body class="index-page">
+    <!-- Header -->
+    <header id="header" class="header fixed-top">
+      <div class="branding d-flex align-items-cente">
+        <div
+          class="container position-relative d-flex align-items-center justify-content-between"
+        >
+          <!-- Logo -->
+          <a href="index.html" class="logo d-flex align-items-center">
+            <img class="sitename" src="./assets/img/logo.png" alt="Logo" />
+          </a>
+          <!-- Nav menu -->
+          <nav id="navmenu" class="navmenu">
+            <!-- Menu items -->
+            <ul>
+              <li><a href="index.html#hero" class="active">Home</a></li>
+              <li><a href="index.html#about">About</a></li>
+              <!-- Sub Menu items for Academics -->
+              <li class="dropdown">
+                <a href="index.html#academics">
+                  <span>Academics</span>
+                  <i class="bi bi-chevron-down toggle-dropdown"></i>
+                </a>
+                <ul>
+                  <li><a href="vocational.html">Vocational</a></li>
+                  <li><a href="Secondary.html">Secondary</a></li>
+                  <li><a href="primary.html">Primary</a></li>
+                </ul>
+              </li>
+              <!-- Academics Sub menu items end -->
+              <li><a href="index.html#activities">Activities</a></li>
+              <li><a href="index.html#news">News</a></li>
+              <li><a href="index.html#gallery">Gallery</a></li>
+              <!-- Sub menu for Discover -->
+              <li class="dropdown">
+                <a href="#">
+                  <span>Discover</span>
+                  <i class="bi bi-chevron-down toggle-dropdown"></i>
+                </a>
+                <ul>
+                  <li><a href="Alumni.html#discover">Alumni</a></li>
+                  <li>
+                    <a href="ApplicationPri.html">Application Form Primary</a>
+                  </li>
+                  <li>
+                    <a href="ApplicationSec.html">Application Form Secondary</a>
+                  </li>
+                </ul>
+              </li>
+
+              <!-- Discover sub menu ended -->
+              <li><a href="index.html#contact">Contact</a></li>
+              <!-- Login Button -->
+              <li><a id="authButton" href="Login.html">Login</a></li>
+            </ul>
+            <!-- Mobile nav toggle menu icon -->
+            <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+          </nav>
+          <!-- Nav menu ended -->
+        </div>
+      </div>
+    </header>
+    <!-- Header Ended -->
+    <main>
+      <!-- Hero Section -->
+      <section id="hero" class="hero section dark-background">
+        <div
+          id="hero-carousel"
+          class="carousel slide carousel-fade"
+          data-bs-ride="carousel"
+          data-bs-interval="5000"
+        >
+          <div class="carousel-item active">
+            <img src="./assets/img/loginBg.jpg" alt="" />
+            <div class="carousel-container">
+              <!-- Admin Login Page -->
+              <section id="admin-login" class="section admin">
+                <div class="container text-center" style="max-width: 400px">
+                  <h2
+                    style="
+                      font-size: 31px;
+                      width: 100%;
+                      text-align: left;
+                      font-weight: bold;
+                    "
+                  >
+                    Admin Login
+                  </h2>
+                  <form id="login-form">
+                    <label for="email">Email:</label>
+                    <input
+                      type="email"
+                      id="email"
+                      name="email"
+                      required
+                      class="form-control mb-3"
+                    />
+                    <p id="email-error" class="error-message text-danger"></p>
+                    <label for="password">Password:</label>
+                    <div class="password-wrapper mb-3">
+                      <input
+                        type="password"
+                        id="password"
+                        name="password"
+                        required
+                        class="form-control"
+                      />
+                    </div>
+                    <p
+                      id="password-error"
+                      class="error-message text-danger z-10"
+                    ></p>
+
+                    <button type="submit" class="btn btn-primary">Login</button>
+                  </form>
+                </div>
+              </section>
+            </div>
+          </div>
+          <!-- End Carousel Item -->
+        </div>
+      </section>
+      <!-- /Hero Section -->
+    </main>
+
+    <!-- Preloader -->
+    <div id="preloader"></div>
+
+    <!-- Vendor JS Files -->
+    <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/vendor/aos/aos.js"></script>
+
+    <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+    <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+
+    <!-- Auth Script -->
+    <script type="module" src="./assets/js/login.js"></script>
+    <script type="module" src="./assets/js/auth.js"></script>
+    <script type="module" src="./assets/js/firebase-init.js"></script>
+
+    <!-- Main JS File -->
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
